@@ -1,0 +1,22 @@
+{
+	"title": "Car Service Workshop — Process Mining & Bottleneck Analysis",
+	"category": "Power BI",
+	"summary": "Analyzes automotive workshop event logs using Python and Power BI to uncover repair bottlenecks, measure cycle times, and audit workflow conformance.",
+	"year": "2026",
+	"tags": ["Python", "pandas", "Power BI", "Process mining"],
+	"image": "figures/portfolio-overview.png",
+	"imageAlt": "Power BI process mining dashboard showing KPI cards, cycle time by case, average step duration by activity, and a case conformance audit table",
+	"metrics": [
+		{ "value": "302.5 min", "label": "Avg Cycle Time" },
+		{ "value": "65 min", "label": "Top Bottleneck (Repair)" },
+		{ "value": "4 of 6", "label": "Deviation Cases" }
+	],
+	"problem": "Workshop managers lacked visibility into where service orders stalled between vehicle registration and delivery, making it difficult to separate standard service times from rework, skipped quality checks, and incomplete handover logs.",
+	"tools": ["Python", "pandas", "Power BI"],
+	"approach": [
+		"Cleaned raw event logs (SER147–SER152) in Python, computing step-to-step transition durations while excluding terminal delivery steps to prevent skewed averages.",
+		"Engineered case-level conformance flags to detect skipped checks, rechecks, part replacements, duplicate steps, and missing delivery logs.",
+		"Built an executive Power BI dashboard with mechanic filtering, cycle time breakdowns, activity bottleneck rankings, and a full case audit table."
+	],
+	"outcome": "Identified Repair (65 min) and Examination (60 min) as the primary time drivers and flagged 4 non-standard cases—including a skipped quality check in SER148 and an unlogged delivery step in SER149—providing clear targets to standardize workshop handoffs."
+}
