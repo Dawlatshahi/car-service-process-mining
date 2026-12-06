@@ -1,6 +1,6 @@
 {
 	"title": "Car Service Workshop — Process Mining & Bottleneck Analysis",
-	"category": "Power BI", "Python",
+	"category": ["Power BI", "Python"],
 	"summary": "Analyzes automotive workshop event logs using Python and Power BI to uncover repair bottlenecks, measure cycle times, and audit workflow conformance.",
 	"year": "2026",
 	"tags": ["Python", "pandas", "Power BI", "Process mining"],
