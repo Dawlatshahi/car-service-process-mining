@@ -4,7 +4,7 @@
 	"summary": "Analyzes automotive workshop event logs using Python and Power BI to uncover repair bottlenecks, measure cycle times, and audit workflow conformance.",
 	"year": "2026",
 	"tags": ["Python", "pandas", "Power BI", "Process mining"],
-	"image": "figures/portfolio-overview.png",
+	"image": "outputs/portfolio-overview.png",
 	"imageAlt": "Power BI process mining dashboard showing KPI cards, cycle time by case, average step duration by activity, and a case conformance audit table",
 	"metrics": [
 		{ "value": "302.5 min", "label": "Avg Cycle Time" },
