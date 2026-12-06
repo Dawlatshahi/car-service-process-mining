@@ -1,0 +1,7 @@
+Case_ID,Start_Time,End_Time,Total_Steps,Cycle_Time_Min,Primary_Mechanic,Workflow_Path,Skipped_Check,Had_Recheck,Had_Part_Change,Missing_Delivery,Duplicate_Activity
+SER147,2024-11-06 08:15:00,2024-11-06 12:45:00,9,270.0,Mechanic A,Registration -> Assign Mechanic -> Examination -> Service -> Check -> Invoice -> Inform Client -> Settle Invoice -> Deliver Car,False,False,False,False,False
+SER148,2024-11-06 08:45:00,2024-11-06 13:45:00,10,300.0,Mechanic B,Registration -> Assign Mechanic -> Examination -> Repair -> Check -> Recheck -> Invoice -> Inform Client -> Settle Invoice -> Deliver Car,False,True,False,False,False
+SER149,2024-11-06 09:00:00,2024-11-06 13:15:00,9,255.0,Mechanic C,Registration -> Assign Mechanic -> Examination -> Service -> Change Part -> Check -> Invoice -> Inform Client -> Settle Invoice,False,False,True,True,False
+SER150,2024-11-06 09:30:00,2024-11-06 13:45:00,10,255.0,Mechanic A,Registration -> Assign Mechanic -> Examination -> Repair -> Service -> Invoice -> Inform Client -> Deliver Car -> Settle Invoice -> Deliver Car,True,False,False,False,True
+SER151,2024-11-06 10:00:00,2024-11-06 15:45:00,12,345.0,Mechanic B,Registration -> Assign Mechanic -> Examination -> Repair -> Service -> Check -> Recheck -> Change Part -> Invoice -> Inform Client -> Settle Invoice -> Deliver Car,False,True,True,False,False
+SER152,2024-11-06 08:15:00,2024-11-06 14:45:00,9,390.0,Mechanic A,Registration -> Assign Mechanic -> Examination -> Service -> Check -> Invoice -> Inform Client -> Settle Invoice -> Deliver Car,False,False,False,False,False

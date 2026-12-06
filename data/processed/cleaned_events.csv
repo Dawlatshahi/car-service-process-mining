@@ -1,0 +1,60 @@
+Case ID,Activity,Resource,Original_Row,Timestamp_Clean,Step_Number,Next_Activity,Duration_To_Next_Min
+SER147,Registration,Front Desk,1,2024-11-06 08:15:00,1,Assign Mechanic,15.0
+SER147,Assign Mechanic,Service Manager,3,2024-11-06 08:30:00,2,Examination,30.0
+SER147,Examination,Mechanic A,5,2024-11-06 09:00:00,3,Service,90.0
+SER147,Service,Mechanic A,17,2024-11-06 10:30:00,4,Check,45.0
+SER147,Check,Quality Inspector,23,2024-11-06 11:15:00,5,Invoice,30.0
+SER147,Invoice,Billing Department,27,2024-11-06 11:45:00,6,Inform Client,15.0
+SER147,Inform Client,Front Desk,28,2024-11-06 12:00:00,7,Settle Invoice,30.0
+SER147,Settle Invoice,Front Desk,32,2024-11-06 12:30:00,8,Deliver Car,15.0
+SER147,Deliver Car,Front Desk,36,2024-11-06 12:45:00,9,,
+SER148,Registration,Front Desk,4,2024-11-06 08:45:00,1,Assign Mechanic,15.0
+SER148,Assign Mechanic,Service Manager,6,2024-11-06 09:00:00,2,Examination,30.0
+SER148,Examination,Mechanic B,9,2024-11-06 09:30:00,3,Repair,75.0
+SER148,Repair,Mechanic B,19,2024-11-06 10:45:00,4,Check,45.0
+SER148,Check,Quality Inspector,25,2024-11-06 11:30:00,5,Recheck,45.0
+SER148,Recheck,Quality Inspector,30,2024-11-06 12:15:00,6,Invoice,30.0
+SER148,Invoice,Billing Department,37,2024-11-06 12:45:00,7,Inform Client,15.0
+SER148,Inform Client,Front Desk,40,2024-11-06 13:00:00,8,Settle Invoice,30.0
+SER148,Settle Invoice,Front Desk,44,2024-11-06 13:30:00,9,Deliver Car,15.0
+SER148,Deliver Car,Front Desk,48,2024-11-06 13:45:00,10,,
+SER149,Registration,Front Desk,7,2024-11-06 09:00:00,1,Assign Mechanic,15.0
+SER149,Assign Mechanic,Service Manager,8,2024-11-06 09:15:00,2,Examination,30.0
+SER149,Examination,Mechanic C,11,2024-11-06 09:45:00,3,Service,30.0
+SER149,Service,Mechanic C,14,2024-11-06 10:15:00,4,Change Part,75.0
+SER149,Change Part,Mechanic C,26,2024-11-06 11:30:00,5,Check,30.0
+SER149,Check,Quality Inspector,29,2024-11-06 12:00:00,6,Invoice,30.0
+SER149,Invoice,Billing Department,33,2024-11-06 12:30:00,7,Inform Client,15.0
+SER149,Inform Client,Front Desk,38,2024-11-06 12:45:00,8,Settle Invoice,30.0
+SER149,Settle Invoice,Front Desk,43,2024-11-06 13:15:00,9,,
+SER150,Registration,Front Desk,10,2024-11-06 09:30:00,1,Assign Mechanic,15.0
+SER150,Assign Mechanic,Service Manager,12,2024-11-06 09:45:00,2,Examination,30.0
+SER150,Examination,Mechanic A,15,2024-11-06 10:15:00,3,Repair,45.0
+SER150,Repair,Mechanic A,21,2024-11-06 11:00:00,4,Service,75.0
+SER150,Service,Mechanic A,31,2024-11-06 12:15:00,5,Invoice,30.0
+SER150,Invoice,Billing Department,39,2024-11-06 12:45:00,6,Inform Client,15.0
+SER150,Inform Client,Front Desk,41,2024-11-06 13:00:00,7,Deliver Car,30.0
+SER150,Deliver Car,Front Desk,45,2024-11-06 13:30:00,8,Settle Invoice,0.0
+SER150,Settle Invoice,Front Desk,46,2024-11-06 13:30:00,9,Deliver Car,15.0
+SER150,Deliver Car,Front Desk,49,2024-11-06 13:45:00,10,,
+SER151,Registration,Front Desk,13,2024-11-06 10:00:00,1,Assign Mechanic,15.0
+SER151,Assign Mechanic,Service Manager,16,2024-11-06 10:15:00,2,Examination,30.0
+SER151,Examination,Mechanic B,20,2024-11-06 10:45:00,3,Repair,30.0
+SER151,Repair,Mechanic B,24,2024-11-06 11:15:00,4,Service,75.0
+SER151,Service,Mechanic B,34,2024-11-06 12:30:00,5,Check,30.0
+SER151,Check,Quality Inspector,42,2024-11-06 13:00:00,6,Recheck,30.0
+SER151,Recheck,Quality Inspector,47,2024-11-06 13:30:00,7,Change Part,30.0
+SER151,Change Part,Mechanic B,50,2024-11-06 14:00:00,8,Invoice,30.0
+SER151,Invoice,Billing Department,51,2024-11-06 14:30:00,9,Inform Client,30.0
+SER151,Inform Client,Front Desk,52,2024-11-06 15:00:00,10,Settle Invoice,30.0
+SER151,Settle Invoice,Front Desk,53,2024-11-06 15:30:00,11,Deliver Car,15.0
+SER151,Deliver Car,Front Desk,54,2024-11-06 15:45:00,12,,
+SER152,Registration,Front Desk,2,2024-11-06 08:15:00,1,Assign Mechanic,135.0
+SER152,Assign Mechanic,Service Manager,18,2024-11-06 10:30:00,2,Examination,30.0
+SER152,Examination,Mechanic A,22,2024-11-06 11:00:00,3,Service,90.0
+SER152,Service,Mechanic A,35,2024-11-06 12:30:00,4,Check,45.0
+SER152,Check,Quality Inspector,55,2024-11-06 13:15:00,5,Invoice,30.0
+SER152,Invoice,Billing Department,56,2024-11-06 13:45:00,6,Inform Client,15.0
+SER152,Inform Client,Front Desk,57,2024-11-06 14:00:00,7,Settle Invoice,30.0
+SER152,Settle Invoice,Front Desk,58,2024-11-06 14:30:00,8,Deliver Car,15.0
+SER152,Deliver Car,Front Desk,59,2024-11-06 14:45:00,9,,

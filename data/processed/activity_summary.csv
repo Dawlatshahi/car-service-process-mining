@@ -1,0 +1,12 @@
+Activity,Completed_Transitions,Avg_Duration_Min,Median_Duration_Min,Max_Duration_Min
+Repair,3,65.0,75.0,75.0
+Examination,6,60.0,60.0,90.0
+Service,5,45.0,45.0,75.0
+Registration,6,35.0,15.0,135.0
+Check,5,33.0,30.0,45.0
+Assign Mechanic,6,30.0,30.0,30.0
+Change Part,2,30.0,30.0,30.0
+Inform Client,6,30.0,30.0,30.0
+Recheck,2,30.0,30.0,30.0
+Invoice,6,17.5,15.0,30.0
+Settle Invoice,5,15.0,15.0,15.0

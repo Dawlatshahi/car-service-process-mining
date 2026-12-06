@@ -1,0 +1,24 @@
+Source,Target,Frequency,Avg_Duration_Min,Max_Duration_Min
+Registration,Assign Mechanic,6,35.0,135.0
+Assign Mechanic,Examination,6,30.0,30.0
+Invoice,Inform Client,6,17.5,30.0
+START,Registration,6,0.0,0.0
+Inform Client,Settle Invoice,5,30.0,30.0
+Settle Invoice,Deliver Car,5,15.0,15.0
+Deliver Car,END,5,0.0,0.0
+Examination,Service,3,70.0,90.0
+Examination,Repair,3,50.0,75.0
+Service,Check,3,40.0,45.0
+Check,Invoice,3,30.0,30.0
+Repair,Service,2,75.0,75.0
+Check,Recheck,2,37.5,45.0
+Service,Change Part,1,75.0,75.0
+Repair,Check,1,45.0,45.0
+Change Part,Check,1,30.0,30.0
+Change Part,Invoice,1,30.0,30.0
+Inform Client,Deliver Car,1,30.0,30.0
+Recheck,Change Part,1,30.0,30.0
+Recheck,Invoice,1,30.0,30.0
+Service,Invoice,1,30.0,30.0
+Deliver Car,Settle Invoice,1,0.0,0.0
+Settle Invoice,END,1,0.0,0.0
