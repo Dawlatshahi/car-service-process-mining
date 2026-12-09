@@ -47,5 +47,12 @@
 		"Case durations range from 255 to 390 minutes, partly because one case waited 135 minutes for a mechanic.",
 		"One case skipped the quality Check (SER150) and one has no Deliver Car (SER149).",
 		"Recommended balancing mechanic workload, planning parts at Examination and keeping Check mandatory before Invoice."
+	],
+	"gallery": [
+		{
+			"image": "outputs/figures/process_map.png",
+			"caption": "Full process map: every step and path, from start to end",
+			"alt": "Vertical process map of the car service workshop"
+		}
 	]
 }
