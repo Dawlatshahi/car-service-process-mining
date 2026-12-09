@@ -7,11 +7,19 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
-.ipynb_checkpoints/
 
 # Power BI temporary/auto-recovery files (keep .pbix!)
 *.pbix.tmp
 *.abf
 
-# Keep university PDF report private on GitHub
-report/*.pdf
+
+# reports and submission files
+reports/
+*.pdf
+*.docx
+*.pptx
+*.pbix
+# course data (remove this line only if sharing the dataset is allowed)
+data/raw/
+# notebook and system clutter
+.ipynb_checkpoints/
