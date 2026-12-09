@@ -1,22 +1,51 @@
 {
 	"title": "Car Service Workshop — Process Mining & Bottleneck Analysis",
-	"category": ["Python"],
+	"category": [
+		"Python"
+	],
 	"summary": "Turns a car service workshop's event log into process maps with Python and PM4Py, then measures steps, rework, deviations and bottlenecks to show where time is lost.",
 	"year": "2026",
-	"tags": ["Python", "pandas", "PM4Py", "Graphviz", "Process mining"],
+	"tags": [
+		"Python",
+		"pandas",
+		"PM4Py",
+		"Graphviz",
+		"Process mining"
+	],
 	"image": "outputs/figures/portfolio-overview.png",
 	"imageAlt": "Process map of the car service workshop: steps coloured by role, arrows labelled with cases and minutes, slow steps highlighted in orange",
 	"metrics": [
-		{ "value": "302.5 min", "label": "Avg Case Duration" },
-		{ "value": "~45%", "label": "Case Time in Mechanic Phase" },
-		{ "value": "3 of 6", "label": "Cases with Rework" }
+		{
+			"value": "302.5 min",
+			"label": "Avg Case Duration"
+		},
+		{
+			"value": "~45%",
+			"label": "Case Time in Mechanic Phase"
+		},
+		{
+			"value": "3 of 6",
+			"label": "Cases with Rework"
+		}
 	],
 	"problem": "The workshop had no clear view of how service orders really move from registration to delivery: where time is lost, why some cars need rework, and whether mandatory steps such as the quality Check are always followed. Customers therefore get unreliable pick-up times.",
-	"tools": ["Python", "pandas", "PM4Py", "Graphviz", "Jupyter"],
+	"tools": [
+		"Python",
+		"pandas",
+		"PM4Py",
+		"Graphviz",
+		"Jupyter"
+	],
 	"approach": [
 		"Cleaned the event log (6 cases, 59 events, 12 activities, 7 resources) in pandas, fixing five text timestamps stored in a Greek locale format and validating case start/end, duplicates and missing mandatory steps.",
 		"Discovered frequency and performance directly-follows graphs with PM4Py and drew a custom Graphviz process map coloured by role, with slow (60+ min) and rare paths highlighted.",
 		"Analysed performance (steps per case, case duration), rework (Recheck, Change Part), deviations (skipped or missing steps) and the bottleneck, then proposed improvements and better data collection."
 	],
-	"outcome": "Found that the mechanic phase is the bottleneck (about 135 min per case, ~45% of case time) with uneven workload across mechanics; rework in 3 of 6 cases adds about 52 minutes; and case durations range from 255 to 390 minutes, partly due to one case waiting 135 minutes for a mechanic. Also flagged a skipped quality Check (SER150) and a missing Deliver Car (SER149), and recommended balancing mechanic workload, planning parts at Examination and keeping Check mandatory before Invoice."
+	"outcome": [
+		"The mechanic phase is the bottleneck: about 135 min per case (~45% of case time), with uneven workload across mechanics.",
+		"Rework (Recheck, Change Part) appears in 3 of 6 cases and adds about 52 minutes.",
+		"Case durations range from 255 to 390 minutes, partly because one case waited 135 minutes for a mechanic.",
+		"One case skipped the quality Check (SER150) and one has no Deliver Car (SER149).",
+		"Recommended balancing mechanic workload, planning parts at Examination and keeping Check mandatory before Invoice."
+	]
 }
